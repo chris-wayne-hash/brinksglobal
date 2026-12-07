@@ -147,8 +147,8 @@ function startTrackingAnimation() {
      // Show initial animation
     setTimeout(() => {
         originNode.classList.add("active");
-        updateTrackingInfo("Gold shipment confirmed and processed", "5-7 business days");
-        showToast("Arrived - Port of Southampton, UK, in Bond", "info");
+        updateTrackingInfo("Gold Shipment Undergoing Customs Checks", "5-7 business days");
+        showToast("Arrived - Port of Southampton, UK. Undergoing Customs Checks", "info");
     }, 1000);
 }
 
